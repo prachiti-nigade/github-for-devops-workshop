@@ -11,3 +11,12 @@ git status
 git restore testing.py
 clear
 git status
+git status
+git remote add origin https://github.com/prachiti-nigade/github-for-devops-workshop.git
+remote -v
+git status
+remote set-url origin https://github.com/prachiti-nigade/github-for-devops-workshop.git
+git remote -v
+git push origin main
+
+this is some new changes 
